@@ -1,0 +1,52 @@
+/* vsechny styly a jen jak ta stranka bude vypadat je tady */
+
+body{
+    background-image: url(ruisch_bg.jpg);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background-color: #eade5d;
+    padding: 1rem;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: space-around;
+}
+nav ul li a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s, color 0.3s;  
+}
+nav ul li{
+    display: inline;
+}
+nav ul li a:hover{
+    background-color: #fffb00;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+}
+
+.img1{
+  transition-duration: 2s;
+  transition-property: all;
+}
+
+.dc{
+    color: black;
+    text-decoration: dotted;
+    transition-duration: 1s;
+    transition-property: all;
+}
+
+.dc:hover{
+    cursor: pointer;
+}

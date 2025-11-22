@@ -1,0 +1,1 @@
+// tady jsou vsechny skripty zatim tu nic neni
